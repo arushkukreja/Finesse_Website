@@ -152,7 +152,7 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
     <div class="callout">
       <strong>The short version:</strong> Plaid connects your financial institutions without sharing your bank
       username or password with Finesse. We use financial information to provide the app's features.
-      Money-saving offers, which may earn us a commission, and peer benchmarking are optional and off by default. You can disconnect an institution, delete
+      Money-saving offers, which may earn us a commission, are optional and off by default. You can disconnect an institution, delete
       your account, or contact us about your privacy choices at any time.
     </div>
 
@@ -161,7 +161,7 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       <ol>
         <li><a href="#collect">Information we collect</a></li>
         <li><a href="#use">How we use information</a></li>
-        <li><a href="#benchmarks">Optional peer benchmarks</a></li>
+        <li><a href="#benchmarks">No peer benchmarks</a></li>
         <li><a href="#offers">Optional money-saving offers</a></li>
         <li><a href="#providers">Service providers &amp; disclosure</a></li>
         <li><a href="#retention">Retention &amp; deletion</a></li>
@@ -177,16 +177,17 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
     <p>
       We collect the email address and display name associated with your account. If you use Apple or Google
       sign-in, we receive the identifier and profile details that provider makes available under your choices.
-      We also collect the financial preferences you choose to provide, including an optional monthly income
-      estimate, monthly savings goal, age range, state or region, household size and setup, housing status,
-      annual household-income range, financial goal, spending limits, alert frequency, and update preference.
+      We also collect the financial preferences you choose to provide: your financial goal, an optional monthly
+      income estimate, an optional monthly savings goal, the spending categories you track, your monthly spending
+      limit and category budgets, and the alert rules and thresholds you set.
     </p>
     <p>
-      Finesse does not request or use a phone number, exact birth date or year, or gender through onboarding or
-      Profile. On September 7, 2026, Finesse permanently deleted all previously stored values in those legacy
-      profile fields and in a separate legacy state field, then removed the corresponding database columns. The
-      optional current state or region preference described above is stored separately and was not part of that
-      deletion. The deleted legacy fields are not used for personalization, benchmarks, analytics, or marketing.
+      Finesse does not ask for your age or age range, state or region, household size or setup, housing status,
+      household-income range, exact birth date or year, or gender. We collect your phone number only if you connect
+      the optional iMessage assistant described in section 02. On September 7, 2026, Finesse permanently deleted
+      previously stored phone-number, birthday, gender, and state values from account profiles. On September 27,
+      2026, it deleted the age-range, region, household, housing, and income-range fields and the related
+      peer-benchmark settings. In both cases the corresponding database columns were removed.
     </p>
 
     <h3>Linked financial information</h3>
@@ -267,24 +268,31 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       provide support; secure and debug the service; and meet legal obligations.
     </p>
     <p>
-      Some insight, budget-suggestion, and notification text is produced using Vercel AI Gateway, which currently
-      routes requests to Google Gemini and may fall back to OpenAI. The selected context sent for this purpose can
-      include transaction amounts, merchant or category labels, dates, budget amounts, and derived spending
-      trends. We do not intentionally include your name, email address, bank-login credentials, account or routing
-      numbers, Plaid access tokens, or authentication secrets in these prompts.
+      Insights, daily and weekly summaries, budget suggestions, alerts, and notification text in the app are
+      written by Finesse's own rules from your stored data. Finesse does not send your information to an AI model
+      to produce them. AI is used only for the optional iMessage assistant described below and for optional
+      money-saving offers (section 04).
     </p>
 
-    <h2 id="benchmarks"><span class="n">03</span>Optional peer benchmarks</h2>
+    <h3>Optional iMessage assistant</h3>
     <p>
-      Peer benchmarking is optional and off by default. Finesse stores the comparison profile you provide, your
-      benchmark consent choice, the time of an active opt-in, and the consent-text version. No peer-benchmark
-      dataset is currently produced or shown.
+      Finesse is testing an optional assistant that answers questions about your finances over iMessage. It is
+      currently available only to accounts we invite, and it works only after you link your phone number from the
+      app and agree to its terms. Sendblue delivers these messages, so it receives your phone number and the
+      messages you exchange with the assistant. To answer a question, Finesse sends your message, a few recent
+      messages from the same conversation, and the results of read-only lookups on your Finesse data to Vercel AI
+      Gateway, which routes these requests to Google Gemini. Those results can include transaction amounts, dates,
+      merchants, and categories; budgets and alert rules; recurring bills; and account names, types, and balances.
+      We do not send your name, email address, bank-login credentials, account or routing numbers, Plaid access
+      tokens, or authentication secrets. You can text STOP or disconnect in the app at any time.
     </p>
+
+    <h2 id="benchmarks"><span class="n">03</span>No peer benchmarks</h2>
     <p>
-      Before peer benchmarks are activated, Finesse will limit results to normalized, aggregate statistics for
-      sufficiently large groups. Other users will not see your identity, accounts, balances, transactions,
-      merchants, or exact dollar amounts. You can withdraw consent from Profile; doing so clears the active
-      consent timestamp and version. We will update this policy before materially changing this use.
+      Finesse does not compare you with other users. It does not collect a comparison profile or benchmark
+      consent, and on September 27, 2026 it deleted the comparison fields and benchmark-consent settings it had
+      previously stored. If we ever offer peer comparisons, we will update this policy first and ask for your
+      separate consent, which you could withdraw at any time.
     </p>
 
     <h2 id="offers"><span class="n">04</span>Optional money-saving offers</h2>
@@ -318,8 +326,8 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       Service providers process information for the purposes described in this policy. These providers include
       Plaid for bank connectivity; Supabase for authentication, database, and serverless services; Apple and
       RevenueCat for purchases; PostHog for product and subscription analytics; Apple for push delivery; Google
-      and Apple for optional sign-in; Vercel, Google, and OpenAI for limited AI-generated insight and
-      notification copy; and Vercel and Google for optional money-saving offers. Offer partners receive only a
+      and Apple for optional sign-in; Sendblue, Vercel, and Google for the optional iMessage assistant; and
+      Vercel and Google for optional money-saving offers. Offer partners receive only a
       random click identifier when you open an offer. Providers may process information in the United States or other locations where they
       operate.
     </p>
@@ -338,10 +346,9 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       tax, security, or dispute-resolution purposes.
     </p>
     <p>
-      Benchmark-consent and offers-consent records are retained with your account so we can honor and audit
+      Offers-consent records are retained with your account so we can honor and audit
       your choice. Records of offers shown to you, the offers you opened, and the offers you dismissed are kept
-      while your account exists and are deleted with it. Turning
-      benchmark participation off clears the active opt-in timestamp and consent version. Turning offers off
+      while your account exists and are deleted with it. Turning offers off
       keeps the time and version of your last opt-in as a record of your choice. Notification tokens are retained
       only as needed to deliver enabled notifications and are removed when invalid or when your account is deleted.
     </p>
