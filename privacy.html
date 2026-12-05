@@ -139,20 +139,21 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
   <div class="wrap">
     <div class="doc__eyebrow">Legal</div>
     <h1 class="doc__title">Privacy <em>Policy</em></h1>
-    <div class="doc__meta">Last updated: December 4, 2026 · Effective: December 4, 2026</div>
+    <div class="doc__meta">Last updated: December 5, 2026 · Effective: December 5, 2026</div>
 
     <p class="doc__intro">
       Finesse Finance ("Finesse," "we," "us," or "our") provides a personal-finance application and
       related website services. This policy explains what information we collect, why we use it, who
       processes it, and the choices available to you. We do not sell personal information or run cross-app
-      advertising trackers. We use financial information to show third-party offers only if you turn on optional
-      money-saving offers.
+      advertising trackers. We use your recurring phone bills to show cheaper third-party plans unless you turn
+      money-saving offers off.
     </p>
 
     <div class="callout">
       <strong>The short version:</strong> Plaid connects your financial institutions without sharing your bank
       username or password with Finesse. We use financial information to provide the app's features.
-      Money-saving offers, which may earn us a commission, are optional and off by default. You can disconnect an institution, delete
+      Money-saving offers, which may earn us a commission, are on by default and you can turn them off at any time.
+      You can disconnect an institution, delete
       your account, or contact us about your privacy choices at any time.
     </div>
 
@@ -162,7 +163,7 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
         <li><a href="#collect">Information we collect</a></li>
         <li><a href="#use">How we use information</a></li>
         <li><a href="#benchmarks">No peer benchmarks</a></li>
-        <li><a href="#offers">Optional money-saving offers</a></li>
+        <li><a href="#offers">Money-saving offers</a></li>
         <li><a href="#providers">Service providers &amp; disclosure</a></li>
         <li><a href="#retention">Retention &amp; deletion</a></li>
         <li><a href="#security">Security &amp; international processing</a></li>
@@ -270,8 +271,8 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
     <p>
       Insights, daily and weekly summaries, budget suggestions, alerts, and notification text in the app are
       written by Finesse's own rules from your stored data. Finesse does not send your information to an AI model
-      to produce them. AI is used only for the optional iMessage assistant described below and for optional
-      money-saving offers (section 04).
+      to produce them. AI is used only for the optional iMessage assistant described below and to organize
+      partner plan information for money-saving offers (section 04), which involves no information about you.
     </p>
 
     <h3>Optional iMessage assistant</h3>
@@ -295,18 +296,17 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       separate consent, which you could withdraw at any time.
     </p>
 
-    <h2 id="offers"><span class="n">04</span>Optional money-saving offers</h2>
+    <h2 id="offers"><span class="n">04</span>Money-saving offers</h2>
     <p>
-      Finesse Pro members can turn on <strong>Profile → Privacy → Show money-saving offers</strong>. It is
-      <strong>off by default</strong>. When it is on, Finesse looks at your recurring phone bills and, when a
-      cheaper plan from a partner is available, shows it on that bill with the amount you could save. Finesse
-      calculates every amount from your own posted charges and the plan's published regular price.
+      Money-saving offers are <strong>on by default</strong> for every account. You can turn them off at any time
+      under <strong>Profile → Privacy → Money-saving offers</strong>. Finesse looks at your recurring phone bills
+      and, when a cheaper plan from a partner is available, shows it on that bill with the amount you could save.
+      Finesse calculates every amount from your own posted charges and the plan's published regular price.
     </p>
     <p>
-      To choose and describe an offer, we send each phone bill's company, how often it is charged, and its
-      average monthly cost, together with the details of the plans being compared, to Vercel AI Gateway, which
-      routes these requests to Google Gemini. We do not send your name, email address, account numbers,
-      balances, or any other transactions for this purpose.
+      Finesse chooses offers itself, on our own servers, by comparing your bill with partner plans. Your bills and
+      other financial information are not sent to an AI provider or to partners to choose or describe an offer.
+      We use AI only to organize partner plan information, which contains no information about you.
     </p>
     <p>
       When you tap <strong>View offer</strong>, the partner's website opens. The link carries only a random click
@@ -327,7 +327,8 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       Plaid for bank connectivity; Supabase for authentication, database, and serverless services; Apple and
       RevenueCat for purchases; PostHog for product and subscription analytics; Apple for push delivery; Google
       and Apple for optional sign-in; Sendblue, Vercel, and Google for the optional iMessage assistant; and
-      Vercel and Google for optional money-saving offers. Offer partners receive only a
+      Vercel and Google to organize partner plan information for money-saving offers, which involves no information
+      about you. Offer partners receive only a
       random click identifier when you open an offer. Providers may process information in the United States or other locations where they
       operate.
     </p>
@@ -346,10 +347,11 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       tax, security, or dispute-resolution purposes.
     </p>
     <p>
-      Offers-consent records are retained with your account so we can honor and audit
+      Your offers setting is retained with your account so we can honor and audit
       your choice. Records of offers shown to you, the offers you opened, and the offers you dismissed are kept
       while your account exists and are deleted with it. Turning offers off
-      keeps the time and version of your last opt-in as a record of your choice. Notification tokens are retained
+      records when you made that choice, and turning them back on records the version of the offers explanation
+      shown to you. Notification tokens are retained
       only as needed to deliver enabled notifications and are removed when invalid or when your account is deleted.
     </p>
     <p>
