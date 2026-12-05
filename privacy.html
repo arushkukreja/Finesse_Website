@@ -139,19 +139,20 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
   <div class="wrap">
     <div class="doc__eyebrow">Legal</div>
     <h1 class="doc__title">Privacy <em>Policy</em></h1>
-    <div class="doc__meta">Last updated: September 25, 2026 · Effective: September 25, 2026</div>
+    <div class="doc__meta">Last updated: December 4, 2026 · Effective: December 4, 2026</div>
 
     <p class="doc__intro">
       Finesse Finance ("Finesse," "we," "us," or "our") provides a personal-finance application and
       related website services. This policy explains what information we collect, why we use it, who
-      processes it, and the choices available to you. We do not sell personal information, use financial
-      information for advertising, or run cross-app advertising trackers.
+      processes it, and the choices available to you. We do not sell personal information or run cross-app
+      advertising trackers. We use financial information to show third-party offers only if you turn on optional
+      money-saving offers.
     </p>
 
     <div class="callout">
       <strong>The short version:</strong> Plaid connects your financial institutions without sharing your bank
-      username or password with Finesse. We use financial information to provide the app's features, not for
-      advertising. Peer benchmarking is optional and off by default. You can disconnect an institution, delete
+      username or password with Finesse. We use financial information to provide the app's features.
+      Money-saving offers, which may earn us a commission, and peer benchmarking are optional and off by default. You can disconnect an institution, delete
       your account, or contact us about your privacy choices at any time.
     </div>
 
@@ -161,6 +162,7 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
         <li><a href="#collect">Information we collect</a></li>
         <li><a href="#use">How we use information</a></li>
         <li><a href="#benchmarks">Optional peer benchmarks</a></li>
+        <li><a href="#offers">Optional money-saving offers</a></li>
         <li><a href="#providers">Service providers &amp; disclosure</a></li>
         <li><a href="#retention">Retention &amp; deletion</a></li>
         <li><a href="#security">Security &amp; international processing</a></li>
@@ -285,13 +287,40 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       consent timestamp and version. We will update this policy before materially changing this use.
     </p>
 
-    <h2 id="providers"><span class="n">04</span>Service providers and disclosure</h2>
+    <h2 id="offers"><span class="n">04</span>Optional money-saving offers</h2>
+    <p>
+      Finesse Pro members can turn on <strong>Profile → Privacy → Show money-saving offers</strong>. It is
+      <strong>off by default</strong>. When it is on, Finesse looks at your recurring phone bills and, when a
+      cheaper plan from a partner is available, shows it on that bill with the amount you could save. Finesse
+      calculates every amount from your own posted charges and the plan's published regular price.
+    </p>
+    <p>
+      To choose and describe an offer, we send each phone bill's company, how often it is charged, and its
+      average monthly cost, together with the details of the plans being compared, to Vercel AI Gateway, which
+      routes these requests to Google Gemini. We do not send your name, email address, account numbers,
+      balances, or any other transactions for this purpose.
+    </p>
+    <p>
+      When you tap <strong>View offer</strong>, the partner's website opens. The link carries only a random click
+      identifier so the partner can tell us whether a switch happened. We do not share your name, email address,
+      or financial information with the partner. Finesse may earn a commission if you switch. Commission amounts
+      are never used to choose which offer you see, and an offer is shown only when it would save you at least
+      $5 and 15% a month on a bill you already pay. We do not suggest new purchases.
+    </p>
+    <p>
+      We save your choice, the time it is recorded, and the version of the offers explanation associated with it.
+      You can turn offers off at any time in Profile; doing so removes your current offers and stops further
+      sharing for offers. Tapping <strong>Not interested</strong> hides an offer.
+    </p>
+
+    <h2 id="providers"><span class="n">05</span>Service providers and disclosure</h2>
     <p>
       Service providers process information for the purposes described in this policy. These providers include
       Plaid for bank connectivity; Supabase for authentication, database, and serverless services; Apple and
       RevenueCat for purchases; PostHog for product and subscription analytics; Apple for push delivery; Google
-      and Apple for optional sign-in; and Vercel, Google, and OpenAI for limited AI-generated insight and
-      notification copy. Providers may process information in the United States or other locations where they
+      and Apple for optional sign-in; Vercel, Google, and OpenAI for limited AI-generated insight and
+      notification copy; and Vercel and Google for optional money-saving offers. Offer partners receive only a
+      random click identifier when you open an offer. Providers may process information in the United States or other locations where they
       operate.
     </p>
     <p>
@@ -300,7 +329,7 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       share it for cross-context behavioral advertising.
     </p>
 
-    <h2 id="retention"><span class="n">05</span>Retention and deletion</h2>
+    <h2 id="retention"><span class="n">06</span>Retention and deletion</h2>
     <p>
       We retain account and financial information while your account is active and as needed to provide the
       service. Disconnecting an institution removes its active connection and associated data through the app's
@@ -309,8 +338,11 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       tax, security, or dispute-resolution purposes.
     </p>
     <p>
-      Benchmark-consent records are retained with your account so we can honor and audit your choice. Turning
-      participation off clears the active opt-in timestamp and consent version. Notification tokens are retained
+      Benchmark-consent and offers-consent records are retained with your account so we can honor and audit
+      your choice. Records of offers shown to you, the offers you opened, and the offers you dismissed are kept
+      while your account exists and are deleted with it. Turning
+      benchmark participation off clears the active opt-in timestamp and consent version. Turning offers off
+      keeps the time and version of your last opt-in as a record of your choice. Notification tokens are retained
       only as needed to deliver enabled notifications and are removed when invalid or when your account is deleted.
     </p>
     <p>
@@ -326,17 +358,17 @@ footer { border-top: 1px solid var(--border); padding: 40px 0; }
       may request access, correction, deletion, or portability, and may withdraw optional consent where applicable.
     </p>
 
-    <h2 id="security"><span class="n">06</span>Security and international processing</h2>
+    <h2 id="security"><span class="n">07</span>Security and international processing</h2>
     <p>
       Finesse uses encryption in transit and at rest, row-level access controls, and on-device privacy protections.
       No security method is perfect. Finesse operates from the United States, and information may be processed and
       stored there.
     </p>
 
-    <h2 id="children"><span class="n">07</span>Children</h2>
+    <h2 id="children"><span class="n">08</span>Children</h2>
     <p>Finesse is intended for people 18 and older and is not directed to children.</p>
 
-    <h2 id="changes"><span class="n">08</span>Changes and contact</h2>
+    <h2 id="changes"><span class="n">09</span>Changes and contact</h2>
     <p>
       We may update this policy as the service changes. Material changes will be identified by a revised date and,
       when appropriate, an in-app or email notice.
