@@ -791,14 +791,6 @@ h2 em {
 .price-card__features li { display: flex; align-items: flex-start; gap: 10px; }
 .price-card__features li::before { content: "✓"; flex: 0 0 auto; color: var(--green); font-weight: 700; }
 
-.pricing__note {
-  max-width: 700px;
-  margin: 26px auto 0;
-  color: var(--text-muted);
-  font-size: 12px;
-  text-align: center;
-}
-
 .faq-layout {
   display: grid;
   grid-template-columns: .75fr 1.25fr;
