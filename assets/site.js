@@ -83,41 +83,6 @@
     });
   });
 
-  const pricingOptions = {
-    monthly: {
-      price: '$7.99',
-      period: '/ month',
-      note: 'Billed monthly after your 14-day free trial. Cancel anytime.'
-    },
-    annual: {
-      price: '$59.99',
-      period: '/ year',
-      note: 'Billed annually after your 14-day free trial — that’s $5.00 per month.'
-    }
-  };
-
-  const priceButtons = Array.from(document.querySelectorAll('[data-price-cycle]'));
-  const proPrice = document.querySelector('[data-pro-price]');
-  const proPeriod = document.querySelector('[data-pro-period]');
-  const proNote = document.querySelector('[data-pro-note]');
-
-  priceButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const option = pricingOptions[button.dataset.priceCycle];
-      if (!option || !proPrice || !proPeriod || !proNote) return;
-
-      priceButtons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
-      });
-
-      proPrice.textContent = option.price;
-      proPeriod.textContent = option.period;
-      proNote.textContent = option.note;
-    });
-  });
-
   const waitlistForm = document.querySelector('[data-waitlist-form]');
   const waitlistWrapper = document.getElementById('connect-wrap');
   const waitlistStatus = document.getElementById('connect-status');
